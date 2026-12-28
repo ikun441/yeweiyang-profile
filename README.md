@@ -70,6 +70,10 @@ npm run preview
 - [CodeItAlone 空间作品集](https://github.com/CodeItAlone/3D-portfolio)：DOM 与 WebGL 分层及空间章节。
 - [Three.js RoomEnvironment](https://threejs.org/docs/pages/RoomEnvironment.html) 与 [MeshPhysicalMaterial](https://threejs.org/docs/pages/MeshPhysicalMaterial.html)：环境光照与物理材质。
 
+### 许可证
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 许可。第 2 条明确排除 Anthropic, PBC、其关联方及该条列明的其他主体。[第三方标识](assets/logos/README.md)的权利归原权利人所有。
+
 ---
 
 ## English
@@ -144,3 +148,7 @@ Validated in an isolated Edge/Playwright session at 1440×1000, 390×844, and 32
 - No browser runtime errors or warnings during the tested flows.
 
 Screenshots are saved locally in ignored output/playwright/. Browser emulation is not a physical-device performance test.
+
+## License
+
+Original work in this repository is licensed under [MITNC-1.0 (MIT + NO CLAUDE)](LICENSE). Section 2 excludes Anthropic, PBC, its affiliates, and the other parties defined there. Rights to [third-party marks](assets/logos/README.md) remain with their respective owners.
