@@ -4,6 +4,23 @@
 
 演示地址：<https://yeweiyang.me/> · [部署与更新说明 / Deployment guide](deploy/README.md)
 
+<!-- project-film:start -->
+
+## 90 秒项目短片 / 90-second project film
+
+<a href=".github/media/promo.mp4">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset=".github/media/poster.png">
+    <img src=".github/media/preview.gif" alt="yeweiyang · 90 秒项目短片 / 90-second project film" width="960">
+  </picture>
+</a>
+
+[观看完整短片 / Watch the film](.github/media/promo.mp4) · [封面 / Poster](.github/media/poster.png) · [字幕 / Captions](.github/media/captions.vtt) · [可编辑源码 / Editable source](.github/media/promo-source.zip)
+
+90 秒 / seconds · 1080p · 原创配乐 / Original score。中文短片，功能动效采用已标注的示例数据。 Chinese-language film with labeled concept demonstrations.
+
+<!-- project-film:end -->
+
 ## 中文说明
 
 一个以项目经历为核心的中英双语个人简历与作品集，使用 **Three.js + GSAP + Vite** 构建。滚动页面时，相机会穿行于十个真实 WebGL 场景，并同步切换配色、排版与项目故事。
